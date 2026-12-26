@@ -1,6 +1,6 @@
 # Apks-att-realease — Central de Atualizações APK
 
-Repositório privado centralizando os **APKs** publicados via **GitHub Releases** para atualização prática no **Galaxy Tab S10 Ultra** e **Galaxy S25** usando o **Obtainium** (ou atualizadores embutidos nos apps).
+Repositório **público** (somente APKs nas Releases, sem código-fonte nem chaves de assinatura) centralizando atualizações diretas para **Galaxy Tab S10 Ultra**, **Galaxy S25** e aparelhos da família.
 
 > **Segurança:** chaves de assinatura (`.jks` / `.keystore`) e binários `.apk` **nunca** entram no histórico do Git — apenas como assets anexados nas Releases.
 
@@ -8,27 +8,20 @@ Repositório privado centralizando os **APKs** publicados via **GitHub Releases*
 
 | App | Versão | Package ID | Tag mais recente | Regex do APK (Obtainium) | Regex do Título (Obtainium) |
 | --- | --- | --- | --- | --- | --- |
-| **InkUp Studio** | `1.2.0` (`versionCode 5`) | `com.inkup.studio` | `inkup-studio-v1.2.0` | `^InkUp-Studio\.apk$` | `^InkUp Studio` |
+| **InkUp Studio** | `1.2.1` (`versionCode 6`) | `com.inkup.studio` | `inkup-studio-v1.2.1` | `^InkUp-Studio\.apk$` | `^InkUp Studio` |
 | **VeloClip** | `1.0.1` (`versionCode 2`) | `com.veloclip.downloader` | `veloclip-v1.0.1` | `^VeloClip-arm64-v8a\.apk$` | `^VeloClip` |
 
-*(No **InkUp Studio v1.2.0+**, há atualizador interno direto no app com popup e barra de progresso — não precisa do Obtainium! Para aparelhos 32-bit antigos no VeloClip, use o asset `VeloClip-armeabi-v7a.apk`.)*
+*(No **InkUp Studio v1.2.0+**, há atualizador interno direto no app com popup e barra de progresso — **zero token**, sem precisar do Obtainium! Na **v1.2.1+**, a consulta e o download usam diretamente a CDN pública do GitHub via `apps.json` e `releases/download/...`, evitando limites de taxa. Para aparelhos 32-bit antigos no VeloClip, use o asset `VeloClip-armeabi-v7a.apk`.)*
 
-## Como configurar no Obtainium (feito uma única vez)
+## Atualização opcional via Obtainium
 
-Como este repositório é **privado**, siga os 3 passos abaixo no seu Tab S10 Ultra / Galaxy S25:
+Como este repositório é **público**, **não precisa de token**:
 
-1. **Criar um token somente leitura no GitHub:**
-   - Acesse **GitHub → Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**.
-   - Em **Repository access**, selecione **Only select repositories** e marque apenas `Apks-att-realease`.
-   - Em **Permissions → Repository permissions**, marque **Contents: Read-only**.
-2. **Colar o token no Obtainium:**
-   - Abra o **Obtainium → Configurações → GitHub Personal Access Token** e cole o token gerado.
-3. **Adicionar cada app:**
-   - Toque em **Adicionar App** e informe a URL: `https://github.com/michelldufs/Apks-att-realease`
-   - Ative **Fallback to older releases** (*Tentar versões anteriores*).
-   - Preencha o filtro de APK (**APK filter RegEx**) e o filtro de título (**Include release titles matching RegEx** / **Filter release titles by RegEx**) exatamente como na tabela acima.
+1. Abra o **Obtainium → Adicionar App** e informe: `https://github.com/michelldufs/Apks-att-realease`
+2. Ative **Fallback to older releases** (*Tentar versões anteriores*).
+3. Preencha o filtro de APK (**APK filter RegEx**) e o filtro de título (**Include release titles matching RegEx**) conforme a tabela acima.
 
-Depois disso, sempre que uma nova Release for publicada, o Obtainium detecta e oferece o botão **Atualizar** (mantendo seus dados intactos).
+Depois disso, sempre que uma nova Release for publicada, o app (ou o Obtainium) detecta e oferece o botão **Atualizar** mantendo todos os dados locais intactos.
 
 ## Padrão para novos apps (jogos arcade, xadrez e futuros)
 
