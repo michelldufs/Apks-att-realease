@@ -30,6 +30,34 @@
       ],
       "obtainiumApkRegex": "^VeloClip-arm64-v8a\\.apk$",
       "obtainiumTitleRegex": "^VeloClip"
+    },
+    {
+      "slug": "arcade-classico",
+      "name": "Arcade Clássico",
+      "packageId": "com.arcade.triplo",
+      "versionName": "2.1.0",
+      "versionCode": 6,
+      "latestTag": "arcade-classico-v2.1.0",
+      "apkAsset": "Arcade-Classico.apk",
+      "apkSizeBytes": 1005274,
+      "notes": "Pacote 5 em 1 (Paciência, Tetris, Snake, Dominó e Pife de 9) com atualizador automático interno e aviso de \"Sem mais jogadas\" no Paciência.",
+      "inAppUpdater": true,
+      "obtainiumApkRegex": "^Arcade-Classico\\.apk$",
+      "obtainiumTitleRegex": "^Arcade Clássico"
+    },
+    {
+      "slug": "xadrez-3d",
+      "name": "Xadrez 3D",
+      "packageId": "com.arcade.xadrez3d",
+      "versionName": "1.1.0",
+      "versionCode": 2,
+      "latestTag": "xadrez-3d-v1.1.0",
+      "apkAsset": "Xadrez-3D.apk",
+      "apkSizeBytes": 613908,
+      "notes": "Xadrez 3D 11x11 (Dragão, Mago e Anjo) com IA em Web Worker, vista ortográfica, modo 2D e atualizador automático interno.",
+      "inAppUpdater": true,
+      "obtainiumApkRegex": "^Xadrez-3D\\.apk$",
+      "obtainiumTitleRegex": "^Xadrez 3D"
     }
   ]
 }
