@@ -8,10 +8,10 @@ Repositório privado centralizando os **APKs** publicados via **GitHub Releases*
 
 | App | Versão | Package ID | Tag mais recente | Regex do APK (Obtainium) | Regex do Título (Obtainium) |
 | --- | --- | --- | --- | --- | --- |
-| **InkUp Studio** | `1.1.2` (`versionCode 4`) | `com.inkup.studio` | `inkup-studio-v1.1.2` | `^InkUp-Studio\.apk$` | `^InkUp Studio` |
+| **InkUp Studio** | `1.2.0` (`versionCode 5`) | `com.inkup.studio` | `inkup-studio-v1.2.0` | `^InkUp-Studio\.apk$` | `^InkUp Studio` |
 | **VeloClip** | `1.0.1` (`versionCode 2`) | `com.veloclip.downloader` | `veloclip-v1.0.1` | `^VeloClip-arm64-v8a\.apk$` | `^VeloClip` |
 
-*(Para aparelhos 32-bit antigos no VeloClip, use o asset `VeloClip-armeabi-v7a.apk`.)*
+*(No **InkUp Studio v1.2.0+**, há atualizador interno direto no app com popup e barra de progresso — não precisa do Obtainium! Para aparelhos 32-bit antigos no VeloClip, use o asset `VeloClip-armeabi-v7a.apk`.)*
 
 ## Como configurar no Obtainium (feito uma única vez)
 
