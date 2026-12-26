@@ -1,0 +1,89 @@
+name: Publish APK Release
+
+on:
+  push:
+    branches:
+      - "release-staging/**"
+  workflow_dispatch:
+    inputs:
+      staging_branch:
+        description: "Temporary staging branch (must start with release-staging/)"
+        required: true
+        type: string
+      cleanup_branch:
+        description: "Delete staging branch after publishing"
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Validate staging branch name
+        env:
+          STAGING_BRANCH: ${{ inputs.staging_branch || github.ref_name }}
+        run: |
+          if [[ ! "$STAGING_BRANCH" =~ ^release-staging/[A-Za-z0-9._-]+$ ]]; then
+            echo "::error::Invalid staging branch '$STAGING_BRANCH'. Must match ^release-staging/[A-Za-z0-9._-]+$"
+            exit 1
+          fi
+
+      - name: Checkout staging branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.staging_branch || github.ref_name }}
+          fetch-depth: 1
+
+      - name: Publish GitHub Release with APK assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if [[ ! -f staging/release.json ]]; then
+            echo "::error::staging/release.json not found on staging branch"
+            exit 1
+          fi
+
+          TAG=$(jq -r '.tag' staging/release.json)
+          TITLE=$(jq -r '.title' staging/release.json)
+          TARGET=$(jq -r '.target // "main"' staging/release.json)
+          jq -r '.notes // ""' staging/release.json > /tmp/release_notes.md
+
+          mapfile -t ASSETS < <(jq -r '.assets[]' staging/release.json)
+          if [[ ${#ASSETS[@]} -eq 0 ]]; then
+            echo "::error::No assets listed in staging/release.json"
+            exit 1
+          fi
+
+          ASSET_PATHS=()
+          for f in "${ASSETS[@]}"; do
+            if [[ ! -f "$f" ]]; then
+              echo "::error::Listed asset not found: $f"
+              exit 1
+            fi
+            ASSET_PATHS+=("$f")
+          done
+
+          if gh release view "$TAG" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release edit "$TAG" -R "$GITHUB_REPOSITORY" --title "$TITLE" --notes-file /tmp/release_notes.md
+            gh release upload "$TAG" -R "$GITHUB_REPOSITORY" "${ASSET_PATHS[@]}" --clobber
+          else
+            gh release create "$TAG" \
+              -R "$GITHUB_REPOSITORY" \
+              --target "$TARGET" \
+              --title "$TITLE" \
+              --notes-file /tmp/release_notes.md \
+              "${ASSET_PATHS[@]}"
+          fi
+
+      - name: Clean up staging branch
+        if: ${{ success() && (github.event_name == 'push' || inputs.cleanup_branch) }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          STAGING_BRANCH: ${{ inputs.staging_branch || github.ref_name }}
+        run: |
+          gh api -X DELETE "repos/${GITHUB_REPOSITORY}/git/refs/heads/${STAGING_BRANCH}"
