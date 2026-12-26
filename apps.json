@@ -6,9 +6,9 @@
       "slug": "inkup-studio",
       "name": "InkUp Studio",
       "packageId": "com.inkup.studio",
-      "versionName": "1.1.1",
-      "versionCode": 3,
-      "latestTag": "inkup-studio-v1.1.1",
+      "versionName": "1.1.2",
+      "versionCode": 4,
+      "latestTag": "inkup-studio-v1.1.2",
       "apkAsset": "InkUp-Studio.apk",
       "obtainiumApkRegex": "^InkUp-Studio\\.apk$",
       "obtainiumTitleRegex": "^InkUp Studio"
