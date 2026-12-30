@@ -20,20 +20,20 @@
       "slug": "veloclip",
       "name": "VeloClip",
       "packageId": "com.veloclip.downloader",
-      "versionName": "1.1.0",
-      "versionCode": 3,
-      "latestTag": "veloclip-v1.1.0",
+      "versionName": "1.2.0",
+      "versionCode": 4,
+      "latestTag": "veloclip-v1.2.0",
       "apkAsset": "VeloClip-arm64-v8a.apk",
       "apkAssets": [
         "VeloClip-arm64-v8a.apk",
         "VeloClip-armeabi-v7a.apk"
       ],
-      "apkSizeBytes": 19843953,
+      "apkSizeBytes": 19845181,
       "apkSizes": {
-        "VeloClip-arm64-v8a.apk": 19843953,
-        "VeloClip-armeabi-v7a.apk": 18322379
+        "VeloClip-arm64-v8a.apk": 19845181,
+        "VeloClip-armeabi-v7a.apk": 18323607
       },
-      "notes": "Suporte para baixar vídeos do X (x.com, twitter.com, fxtwitter, vxtwitter e fixupx), prioridade para MP4 direto com fallback automático e atualizador automático interno (sem token).",
+      "notes": "Nova opção \"Remover metadados (MP4 limpo)\" ativada por padrão: remux nativo sem perda de qualidade em fluxos únicos (X, TikTok, Instagram e Pinterest) preservando B-frames, com fallback automático e preferência salva.",
       "inAppUpdater": true,
       "obtainiumApkRegex": "^VeloClip-arm64-v8a\\.apk$",
       "obtainiumTitleRegex": "^VeloClip"

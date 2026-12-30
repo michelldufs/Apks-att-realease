@@ -9,7 +9,7 @@ Repositório **público** (somente APKs nas Releases, sem código-fonte nem chav
 | App | Versão | Package ID | Tag mais recente | Regex do APK (Obtainium) | Regex do Título (Obtainium) |
 | --- | --- | --- | --- | --- | --- |
 | **InkUp Studio** | `1.3.0` (`versionCode 8`) | `com.inkup.studio` | `inkup-studio-v1.3.0` | `^InkUp-Studio\.apk$` | `^InkUp Studio` |
-| **VeloClip** | `1.1.0` (`versionCode 3`) | `com.veloclip.downloader` | `veloclip-v1.1.0` | `^VeloClip-arm64-v8a\.apk$` | `^VeloClip` |
+| **VeloClip** | `1.2.0` (`versionCode 4`) | `com.veloclip.downloader` | `veloclip-v1.2.0` | `^VeloClip-arm64-v8a\.apk$` | `^VeloClip` |
 | **Arcade Clássico** | `3.0.0` (`versionCode 16`) | `com.arcade.triplo` | `arcade-classico-v3.0.0` | `^Arcade-Classico\.apk$` | `^Arcade Clássico` |
 | **Xadrez 3D** | `1.1.0` (`versionCode 2`) | `com.arcade.xadrez3d` | `xadrez-3d-v1.1.0` | `^Xadrez-3D\.apk$` | `^Xadrez 3D` |
 
