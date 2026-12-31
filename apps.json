@@ -33,6 +33,8 @@
         "VeloClip-arm64-v8a.apk": 19845181,
         "VeloClip-armeabi-v7a.apk": 18323607
       },
+      "windowsAsset": "VeloClip-Windows.zip",
+      "windowsSizeBytes": 40791,
       "notes": "Nova opção \"Remover metadados (MP4 limpo)\" ativada por padrão: remux nativo sem perda de qualidade em fluxos únicos (X, TikTok, Instagram e Pinterest) preservando B-frames, com fallback automático e preferência salva.",
       "inAppUpdater": true,
       "obtainiumApkRegex": "^VeloClip-arm64-v8a\\.apk$",

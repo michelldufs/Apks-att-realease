@@ -13,7 +13,7 @@ Repositório **público** (somente APKs nas Releases, sem código-fonte nem chav
 | **Arcade Clássico** | `3.0.0` (`versionCode 16`) | `com.arcade.triplo` | `arcade-classico-v3.0.0` | `^Arcade-Classico\.apk$` | `^Arcade Clássico` |
 | **Xadrez 3D** | `1.1.0` (`versionCode 2`) | `com.arcade.xadrez3d` | `xadrez-3d-v1.1.0` | `^Xadrez-3D\.apk$` | `^Xadrez 3D` |
 
-*(No **InkUp Studio v1.2.0+** e no **VeloClip v1.1.0+**, há atualizador interno direto no app com popup e barra de progresso — **zero token**, sem precisar do Obtainium! A consulta e o download usam diretamente a CDN pública do GitHub via `apps.json` e `releases/download/...`, evitando limites de taxa. No VeloClip, o atualizador escolhe automaticamente o APK da arquitetura do aparelho; para instalação manual em aparelhos 32-bit antigos, use `VeloClip-armeabi-v7a.apk`.)*
+*(No **InkUp Studio v1.2.0+** e no **VeloClip v1.1.0+**, há atualizador interno direto no app com popup e barra de progresso — **zero token**, sem precisar do Obtainium! A consulta e o download usam diretamente a CDN pública do GitHub via `apps.json` e `releases/download/...`, evitando limites de taxa. No VeloClip, o atualizador escolhe automaticamente o APK da arquitetura do aparelho; para instalação manual em aparelhos 32-bit antigos, use `VeloClip-armeabi-v7a.apk`; para Windows, baixe `VeloClip-Windows.zip`.)*
 
 ## Atualização opcional via Obtainium
 
