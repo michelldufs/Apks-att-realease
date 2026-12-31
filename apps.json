@@ -20,22 +20,22 @@
       "slug": "veloclip",
       "name": "VeloClip",
       "packageId": "com.veloclip.downloader",
-      "versionName": "1.2.0",
-      "versionCode": 4,
-      "latestTag": "veloclip-v1.2.0",
+      "versionName": "1.2.1",
+      "versionCode": 5,
+      "latestTag": "veloclip-v1.2.1",
       "apkAsset": "VeloClip-arm64-v8a.apk",
       "apkAssets": [
         "VeloClip-arm64-v8a.apk",
         "VeloClip-armeabi-v7a.apk"
       ],
-      "apkSizeBytes": 19845181,
+      "apkSizeBytes": 19847205,
       "apkSizes": {
-        "VeloClip-arm64-v8a.apk": 19845181,
-        "VeloClip-armeabi-v7a.apk": 18323607
+        "VeloClip-arm64-v8a.apk": 19847205,
+        "VeloClip-armeabi-v7a.apk": 18325627
       },
       "windowsAsset": "VeloClip-Windows.zip",
-      "windowsSizeBytes": 40791,
-      "notes": "Nova opção \"Remover metadados (MP4 limpo)\" ativada por padrão: remux nativo sem perda de qualidade em fluxos únicos (X, TikTok, Instagram e Pinterest) preservando B-frames, com fallback automático e preferência salva.",
+      "windowsSizeBytes": 41774,
+      "notes": "Novo botão \"Copiar título\" logo abaixo do título na tela \"Salvo na galeria!\" (toque no título também copia), na prévia e em Downloads recentes, além de capturar o texto completo de posts do X sem links t.co.",
       "inAppUpdater": true,
       "obtainiumApkRegex": "^VeloClip-arm64-v8a\\.apk$",
       "obtainiumTitleRegex": "^VeloClip"
