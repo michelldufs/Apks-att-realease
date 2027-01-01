@@ -49,7 +49,7 @@
       "latestTag": "arcade-classico-v3.4.0",
       "apkAsset": "Arcade-Classico.apk",
       "apkSizeBytes": 7147351,
-      "notes": "Novo 9º jogo Jogo da Forca com 3 dificuldades (Fácil, Médio e Difícil — 300 fases verificadas 100% offline), 10 mundos por dificuldade com abertura imediata do próximo mundo e grade 3×3 no Hub.",
+      "notes": "Novo 9º jogo Jogo da Forca com 3 dificuldades (Fácil, Médio e Difícil — 300 fases verificadas 100% offline), 10 mundos por dificuldade com abertura imediata do próximo mundo e grade 3×3 no Hub. Correção de compatibilidade de instalação no Android 15/16 (resources.arsc STORED).",
       "inAppUpdater": true,
       "obtainiumApkRegex": "^Arcade-Classico\\.apk$",
       "obtainiumTitleRegex": "^Arcade Clássico"
